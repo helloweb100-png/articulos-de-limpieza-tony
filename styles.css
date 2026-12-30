@@ -236,6 +236,7 @@ html.js .rv.in { opacity: 1; transform: none; transition: opacity 1s var(--ease)
 .rot__mark.draw { animation: markDraw .8s var(--ease) both; }
 @keyframes markDraw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .hero__sub { font-size: 1.05rem; color: var(--muted); max-width: 52ch; margin-top: 1.4rem; }
+.hero__copy .eyebrow::before { flex: none; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.8rem; }
 .hero__micro { margin-top: 1.4rem; display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; font-family: var(--f-mono); font-size: .78rem; color: var(--muted); }
 .hero__visual { position: relative; width: min(88vw, 460px); aspect-ratio: 4 / 5; margin-inline: auto; perspective: 1200px; }
@@ -636,6 +637,7 @@ html.js .map-card.rv.in { transform: none; }
   .hdr__cta { margin-left: auto; }
   .burger { display: none; }
   .hero__grid { grid-template-columns: 1.1fr .9fr; gap: 3rem; }
+  .hero__copy .eyebrow { text-wrap: balance; }
   .hero__visual { width: min(100%, 480px); margin-inline: auto 0; }
   .vz__title { padding-inline: 2rem; }
   .stats { grid-template-columns: repeat(4, 1fr); max-width: 900px; }
